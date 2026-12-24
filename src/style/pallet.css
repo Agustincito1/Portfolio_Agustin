@@ -1,14 +1,10 @@
 :root {
-  --dv: #1c1c2c;
-  --mi: #4a0735;
-  --am: #56a3fa;
-  --lv: #b0a4d4;
-  --gp: #a6a6a6;
-  --bp: #f7f7f7;
-  --mo: #1c1c2c;
-  --gp: #2f3034;
-  --ls: #b1a7d4;
-  --an: #2a3c64;
-  --bh: #f1f1f1;
-  --pl: #381b46;
+  --back: #14151a;
+  --cback: #24272e;
+  --subtext: #80459f;
+  --offtext:#f8f8f8;
+  --btext: #f8f8f8;
+  --title: #f8f8f8;
+  --line: #dadcdb;
+  --border: #3b3e45;
 }

@@ -30,3 +30,4 @@ En resumen, con un diseño bien equilibrado y algunos toques estratégicos, esto
 -mejorar re direccionamiento
 -dar detalles a los modulos, imagenes. gifs
 -mejorar imagenes en general
+
