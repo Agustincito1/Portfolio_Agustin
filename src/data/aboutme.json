@@ -7,14 +7,16 @@
     [
         {
             "titulo": "TÉCNICO EN INFORMÁTICA PROFESIONAL Y PERSONAL",
-            "imagen": "./public/pageImgs/epet34.webp",
+            "imagen": "./public/pageImgs/school.svg",
+            "alt": "secundaria",
             "link": "https://epet34.net.ar/index.php",
             "institucion": "Epet 34",
             "fecha": "2019 - 2024"
         },
         {
             "titulo": "ANALISTA EN SISTEMAS DE COMPUTACION",
-            "imagen": "./public/pageImgs/university.webp",
+            "imagen": "./public/pageImgs/university.svg",
+            "alt" : "universidad",
             "link": "https://www.isn10.edu.ar/",
             "institucion": "Instituto Superior Normal 10",
             "fecha": "2024 - 2027"
