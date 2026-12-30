@@ -4,20 +4,14 @@
 @tailwind utilities;
 
 :root {
-  --dv: #1c1c2c; /* Dark Violet */
-  --mi: #4a0735; /* Morado Intenso */
-  --am: #56a3fa; /* Azul Mediterráneo */
-  --lv: #b0a4d4; /* Lavanda */
-  --gp: #a6a6a6; /* Gris Plata */
-  --bp: #f7f7f7; /* Blanco Perla */
-  --mo: #1c1c2c; /* Morado Oscuro */
-  --ga: #2f3034; /* Gris Plomo */
-  --ls: #b1a7d4; /* Lavanda Suave */
-  --an: #2a3c64; /* Azul Noche */
-  --mo: #381b46;
-  --bh: #f1f1f1; /* Blanco Hueso */
-  --lk: #675992d8;
-  --ml: #810c5c;
+  --back: #14151a;
+  --cback: #24272e;
+  --subtext: #80459f;
+  --offtext:#f8f8f8;
+  --btext: #f8f8f8;
+  --title: #f8f8f8;
+  --line: #dadcdb;
+  --border: #3b3e45;
 }
 
 /* index.css */
@@ -54,7 +48,7 @@ a {
   opacity: 0;
 }
 .linkText {
-  font-size: clamp(0.1rem, 2.8vw, 1rem);
+  font-size: 1vw;
 }
 .Text {
   font-size: clamp(0.15rem, 2vw, 10rem);
@@ -80,7 +74,7 @@ a {
 
 @media (min-width: 640px) {
   .linkText {
-    font-size: clamp(0.1rem, 2.5vw, 7rem);
+    font-size: clamp(0.1rem, vw, 2rem);
   }
   .Text {
     font-size: clamp(0.15rem, 2.2vw, 7rem);
@@ -106,18 +100,10 @@ a {
 }
 
 .selectedLinked {
-  transform: translateY(-0.5rem);
-  color: var(--am);
-  text-decoration: underline;
-  transform: scale(1.2);
+ 
 }
 
-.hoverLink:hover {
-  transform: translateY(-0.5rem);
-  color: var(--am);
-  text-decoration: underline;
-  transform: scale(1.2);
-}
+
 
 .hijo.hovered {
   position: absolute;

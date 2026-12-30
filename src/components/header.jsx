@@ -1,30 +1,41 @@
 import ScrollReveal from '../functions/ScrollReveal.jsx';
 import Linki from './header/link.jsx';
 
-function Header() {
+const navItems = [
+  { id: 0, name: 'About me', icon: 'public/pageImgs/user.svg', alt: 'User' },
+  { id: 1, name: 'Skills', icon: 'public/pageImgs/brain.svg', alt: 'Skills' },
+  { id: 2, name: 'Projects', icon: 'public/pageImgs/briefcase-business.svg', alt: 'Projects' },
+  { id: 3, name: 'Others', icon: 'public/pageImgs/folder-kanban.svg', alt: 'Others' },
+];
 
+function Header({ seccionActiva, onSelectSection }) {
   return (
-
     <>
-      <div id="Agustin" className="spacer h-[10vw] ">
-      </div>
+      <div id="Agustin" className="spacer h-[10vw]" />
 
-      <header className="z-100 w-[100%] linkText h-fit bg-[var(--dv)] left-0 text-[var(--lv)] p-[9%] pb-[2%] pt-[3.5%] fixed ">
+      <header className="fixed left-0 top-0 z-[100] box-border h-full w-[20vw] bg-[var(--back)] p-[2%] text-[var(--offtext)] linkText">
         <ScrollReveal>
-          <nav className="w-full h-fit" id="nav">
-            <ul className="w-full h-full linkText flex justify-between underline-offset-[30%]">
-              <li className="w-fit h-fit "><Linki id="Agustin" text="Agustin" name="Agustin" /></li>
-              <li className="w-fit h-fit"><Linki id="Aboutme" text="Sobre mi" name="Sobre mi" /></li>
-              <li className="w-fit h-fit"><Linki id="Porfolio" text="Proyectos" name="Proyectos" /></li>
-              <li className="w-fit h-fit"><Linki id="Skills" text="Habilidades" name="Habilidades" /></li>
-              <li className="w-fit h-fit"><Linki id="Education" text="Educacion" name="Educacion" /></li>
-              <li className="w-fit h-fit"><Linki id="Contactme" text="Contactame" name="Contactame" /></li>
+          <nav className="grid h-full w-full gap-[5%]" id="nav">
+            <h2 className="text-center font-bold text-[var(--subtext)]">PortFolio</h2>
+            <hr className="border-[var(--subtext)]" />
+            <ul className="grid h-full w-full content-between linkText underline-offset-[30%]">
+              {navItems.map((item) => (
+                <li key={item.id} className="flex w-full items-center gap-3">
+                  <img src={item.icon} alt={item.alt} />
+                  <Linki
+                    id={item.id}
+                    name={item.name}
+                    onSelectSection={onSelectSection}
+                    isActive={seccionActiva === item.id}
+                  />
+                </li>
+              ))}
             </ul>
           </nav>
         </ScrollReveal>
       </header>
     </>
-  )
+  );
 }
-// border-red-500 border
-export default Header
+
+export default Header;

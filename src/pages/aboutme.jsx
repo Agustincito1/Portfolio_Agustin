@@ -8,17 +8,27 @@ function Aboutme() {
   return (
       <>
        <ScrollReveal>
-          <section className='mb-[15%] mt-[10%] max-w-[85vw] w-full grid gap-[3%] font-bold' >
-            <h2 className="titleHard text-[var(--lv)] " >Sobre mi</h2>
+          <section>
+            <img src="./public/pageImgs/yo.webp" alt="Agustin" className="rounded-[50%] w-[20vw] h-[20vw] max-w-[200px] max-h-[200px] min-w-[100px] min-h-[100px] mx-auto" />
+            <h2 className="titleHard text-[var(--lv)] " >
+              I’M 
+              <span className="text-[var(--am)]">LAZARO ARDEOLA</span>
+            </h2>
             <p className="Text text-[var(--bh)] font-thin">
-                Soy un programador en constante evolucion, siempre en busca de desafios que me 
-                impulsen a alcanzar mis límites que me permita seguir aprendiendo y mejorando. 
-                Mi objetivo es crecer tanto profesional como técnicamente, y contribuir con sol
-                uciones innovadoras que resuelvan problemas reales.
+                  Desarrollador en constante evolución, enfocado en superar límites, aprender continuamente y crear soluciones.
             </p>
-            <p className="Text text-[var(--ml)] font-bold">
-                Actualmente, estoy estudiando por mi cuenta para convertirme en desarrollador Full-Stack
-            </p>
+          </section>
+          <section >
+            <article>
+              <img src="./public/pageImgs/school.webp" alt="secundaria" />
+              <h3>TÉCNICO EN INFORMÁTICA PROFESIONAL Y PERSONAL</h3>
+              <h4>2019 - 2024</h4>
+            </article>
+            <article>
+              <img src="./public/pageImgs/university.webp" alt="universidad" />
+              <h3>ANALISTA EN SISTEMAS DE COMPUTACION </h3>
+              <h4>2024-2027</h4>
+            </article>
           </section>
         </ScrollReveal>
       </>
