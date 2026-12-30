@@ -1,0 +1,75 @@
+{
+    "FRONT-END":{
+        "WEB DEVELOPMENT": [
+
+            {
+                "HTML": "public/pageImgs/html.svg"
+            },
+            {
+                "CSS": "public/pageImgs/css.svg"
+            },
+            {
+                "JavaScript": "public/pageImgs/javascript.svg"
+            },
+            {
+                "React": "public/pageImgs/react.svg"
+            },
+            {
+                "Next.js": "public/pageImgs/nextjs.svg"
+            },
+            {
+                "Tailwind CSS": "public/pageImgs/tailwindcss.svg"
+            }
+        ],
+        "MOBILE DEVELOPMENT": [
+            {
+                "React Native": "public/pageImgs/reactnative.svg"
+            },
+            {
+                "Android Studio": "public/pageImgs/androidstudio.svg"
+            },
+            {
+                "Java": "public/pageImgs/java.svg"
+            },
+            {
+                "Kotlin": "public/pageImgs/kotlin.svg"
+            }
+        ],
+        "DESIGN TOOLS": [
+            {
+                "Figma": "public/pageImgs/figma.svg"
+            },
+            {
+                "Adobe Photoshop": "public/pageImgs/photoshop.svg"
+            },
+            {
+                "Adobe Illustrator": "public/pageImgs/illustrator.svg"
+            }
+        ]
+    },
+    "BACK-END":{
+        "WEB DEVELOPMENT": [
+            {
+                "Node.js": "public/pageImgs/nodejs.svg"
+            },
+            {
+                "Express.js": "public/pageImgs/expressjs.svg"
+            },
+            {
+                "MongoDB": "public/pageImgs/mongodb.svg"
+            },
+            {
+                "MySQL": "public/pageImgs/mysql.svg"
+            }
+        ],
+        "CLOUD EXPERIENCE": [
+            {
+                "Render": "public/pageImgs/render.svg"
+            },
+            {
+                "Firebase": "public/pageImgs/firebase.svg"
+            }
+        ]
+    }
+        
+}
