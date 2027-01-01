@@ -1,12 +1,12 @@
-[{
+{
     "projects": [
         {
             "id": 1,
             "name": "Sistema de Gestion de boletos",
             "description": "Aplicación web para la gestión de boletos de transporte, desarrollada con React y Tailwind CSS.",
-            "images": ["./public/pageImgs/boletos.webp"],
-            "technologies": ["React", "Tailwind CSS",   "JavaScript"],
+            "images": ["pageImgs/folder-kanban.svg"],
+            "technologies": ["pageImgs/react-svgrepo-com.svg", "pageImgs/tailwind-css-svgrepo-com.svg", "pageImgs/js-svgrepo-com.svg"],
             "link": "https://github.com/AgustinMolina/Portfolio"
         }
     ]
-}]
+}

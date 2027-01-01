@@ -1,13 +1,13 @@
-[
+
   {
     "nombre": "LAZARO ARDEOLA",
     "descripcion": "Desarrollador en constante evolución, enfocado en superar límites, aprender continuamente y crear soluciones.",
-    "imagen": "./public/pageImgs/yo.webp",
+    "imagen": "pageImgs/user.svg",
     "estudio": 
     [
         {
             "titulo": "TÉCNICO EN INFORMÁTICA PROFESIONAL Y PERSONAL",
-            "imagen": "./public/pageImgs/school.svg",
+            "imagen": "pageImgs/school.svg",
             "alt": "secundaria",
             "link": "https://epet34.net.ar/index.php",
             "institucion": "Epet 34",
@@ -15,7 +15,7 @@
         },
         {
             "titulo": "ANALISTA EN SISTEMAS DE COMPUTACION",
-            "imagen": "./public/pageImgs/university.svg",
+            "imagen": "pageImgs/university.svg",
             "alt" : "universidad",
             "link": "https://www.isn10.edu.ar/",
             "institucion": "Instituto Superior Normal 10",
@@ -24,4 +24,3 @@
 
     ]
   }
-]

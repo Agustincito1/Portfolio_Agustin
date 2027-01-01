@@ -1,14 +1,10 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client' 
 import { useState } from 'react';
 import './style/index.css';
-import Footer from './components/footer.jsx'
 import Header from './components/header.jsx'
 import Aboutme from './pages/aboutme.jsx';
 import Projects from './pages/projects.jsx';
 import Skill from './pages/skills.jsx';
 import Others from './pages/others.jsx';
-import ScrollReveal from './functions/ScrollReveal.jsx';
 
 const App = () => {
   const [seccionActiva, setSeccionActiva] = useState(0);
@@ -51,4 +47,3 @@ const App = () => {
    
 
 export default App;
-

@@ -1,4 +1,5 @@
-import React, { useEffect, useState, useRef } from "react";
+import { useEffect, useState, useRef } from "react";
+import PropTypes from 'prop-types';
 
 const Typing = ({ children, delay}) => {
     const [isVisible, setVisible] = useState(false);
@@ -42,6 +43,9 @@ const Typing = ({ children, delay}) => {
     );
 };
 
-
+Typing.propTypes = {
+    children: PropTypes.node.isRequired,
+    delay: PropTypes.string,
+};
 
 export default Typing;

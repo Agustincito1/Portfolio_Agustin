@@ -12,4 +12,9 @@ function Profile({ location, title }) {
 }
 
 
+Profile.propTypes = {
+  location: PropTypes.string,
+  title: PropTypes.string,
+};
+
 export default Profile

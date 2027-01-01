@@ -1,4 +1,5 @@
-import React, { useEffect, useState, useRef } from "react";
+import { useEffect, useState, useRef } from "react";
+import propTypes from 'prop-types';
 
 const ScrollReveal = ({ children }) => {
     const [isVisible, setVisible] = useState(false);
@@ -39,5 +40,7 @@ const ScrollReveal = ({ children }) => {
 };
 
 
-
+ScrollReveal.propTypes = {
+    children: propTypes.node.isRequired,
+};
 export default ScrollReveal;

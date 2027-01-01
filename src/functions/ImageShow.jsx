@@ -1,4 +1,5 @@
-import React, { useEffect, useState, useRef } from "react";
+import { useEffect, useState, useRef } from "react";
+import PropTypes from "prop-types";
 
 const ImageScroll = ({ children, percentege }) => {
     const [isVisible, setVisible] = useState(false);
@@ -42,6 +43,10 @@ const ImageScroll = ({ children, percentege }) => {
     );
 };
 
+ImageScroll.propTypes = {
+    children: PropTypes.node.isRequired,
+    percentege: PropTypes.string.isRequired,
+};
 
 
 export default ImageScroll;

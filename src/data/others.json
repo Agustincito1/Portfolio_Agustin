@@ -2,14 +2,11 @@
     "redes": [
         {
             "name": "Github",
-            "url": ""
+            "url": "",
+            "img": "pageImgs/git-svgrepo-com.svg"
         },
         {
             "name": "Linkedin",
-            "url": ""
-        },
-        {
-            "name": "Instagram",
             "url": ""
         },
         {

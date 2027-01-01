@@ -1,4 +1,4 @@
-import React, { useEffect, useState, useRef, Children } from "react";
+import { useEffect, useState, useRef } from "react";
 import PropTypes from "prop-types";
 
 const SectionLinked = ({ active, id, children }) => {
@@ -16,7 +16,7 @@ const SectionLinked = ({ active, id, children }) => {
 
       },
       {
-        hreshold: 0.2,
+        threshold: 0.2,
       }
     );
 
@@ -35,39 +35,22 @@ const SectionLinked = ({ active, id, children }) => {
   }, []);
 
   useEffect(() => {
-    if (!isVisible) {
-      desactivated(); // Llamar a la función cuando el elemento no es visible
-    }
-    else{
-      activated();
-    }
-    
-  }, [isVisible]);
-
-
-  function activated(){
     const divs = document.querySelectorAll('.linked');
-    divs.forEach(div => {
-      divs.forEach(d => d.classList.remove('hoverLink'));
-      divs.forEach(d => d.classList.remove('selectedLinked'));
-      divs.forEach(d => d.classList.add('hoverLink'));
+    divs.forEach((div) => {
+      divs.forEach((otherDiv) => {
+        otherDiv.classList.remove('hoverLink');
+        otherDiv.classList.remove('selectedLinked');
+      });
+      div.classList.add('hoverLink');
     });
 
-    const activeElement = document.querySelector(`a[name="${active}"]`);
-    if (activeElement) {
-      activeElement.classList.add("selectedLinked");
+    if (isVisible) {
+      const activeElement = document.querySelector(`a[name="${active}"]`);
+      if (activeElement) {
+        activeElement.classList.add("selectedLinked");
+      }
     }
-  }
-
-  function desactivated(){
-    const divs = document.querySelectorAll('.linked');
-    divs.forEach(div => {
-      divs.forEach(d => d.classList.remove('hoverLink'));
-      divs.forEach(d => d.classList.remove('selectedLinked'));
-      divs.forEach(d => d.classList.add('hoverLink'));
-    });
-  }
-
+  }, [active, isVisible]);
 
 
   return (
@@ -75,6 +58,13 @@ const SectionLinked = ({ active, id, children }) => {
       {children}
     </div>
   );
+};
+
+
+SectionLinked.propTypes = {
+  active: PropTypes.string.isRequired,
+  id: PropTypes.string.isRequired,
+  children: PropTypes.node.isRequired,
 };
 
 export default SectionLinked;

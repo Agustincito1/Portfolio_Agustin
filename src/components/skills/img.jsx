@@ -11,4 +11,10 @@ function ImageSkill({url, title, link}) {
     )
 }
 
+ImageSkill.propTypes = {
+    url: PropTypes.string,
+    title: PropTypes.string,
+    link: PropTypes.string,
+};
+
 export default ImageSkill

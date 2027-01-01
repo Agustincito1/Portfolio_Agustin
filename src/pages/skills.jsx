@@ -1,4 +1,3 @@
-import React from 'react';
 import ImageSkill from '../components/skills/img';
 import ScrollReveal from '../functions/ScrollReveal.jsx';
 import skills from "../data/skills.json";
@@ -18,12 +17,11 @@ function Skill() {
 
                     <ul className="flex flex-wrap gap-4">
                       {items.map((item) => {
-                        const [title, rawPath] = Object.entries(item)[0];
-                        const src = rawPath.replace(/^public\//, "/");
+                        const [title, src] = Object.entries(item)[0];
 
                         return (
                           <li key={title} className="flex flex-col items-center gap-2">
-                            <ImageSkill src={src} alt={title} />
+                            <ImageSkill url={src} title={title} />
                             <span>{title}</span>
                           </li>
                         );

@@ -1,6 +1,6 @@
-import PropTypes from 'prop-types'; 
 import { downloadCV } from '../../functions/dowloadPdf';
-import React, { useEffect } from 'react';
+import PropTypes from 'prop-types';
+import { useEffect } from 'react';
 
 
 
@@ -26,5 +26,10 @@ function Cv({ text }) {
     </>
   )
 }
+
+
+Cv.propTypes = {
+  text: PropTypes.node,
+};
 
 export default Cv

@@ -8,4 +8,10 @@ function ImageLinks({url, title, link}) {
     )
 }
 
+ImageLinks.propTypes = {
+    url: PropTypes.string,
+    title: PropTypes.string,
+    link: PropTypes.string,
+};
+
 export default ImageLinks

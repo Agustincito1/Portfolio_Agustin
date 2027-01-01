@@ -1,11 +1,12 @@
 import ScrollReveal from '../functions/ScrollReveal.jsx';
 import Linki from './header/link.jsx';
+import PropTypes from 'prop-types';
 
 const navItems = [
-  { id: 0, name: 'About me', icon: 'public/pageImgs/user.svg', alt: 'User' },
-  { id: 1, name: 'Skills', icon: 'public/pageImgs/brain.svg', alt: 'Skills' },
-  { id: 2, name: 'Projects', icon: 'public/pageImgs/briefcase-business.svg', alt: 'Projects' },
-  { id: 3, name: 'Others', icon: 'public/pageImgs/folder-kanban.svg', alt: 'Others' },
+  { id: 0, name: 'About me', icon: 'pageImgs/user.svg', alt: 'User' },
+  { id: 1, name: 'Skills', icon: 'pageImgs/brain.svg', alt: 'Skills' },
+  { id: 2, name: 'Projects', icon: 'pageImgs/briefcase-business.svg', alt: 'Projects' },
+  { id: 3, name: 'Others', icon: 'pageImgs/folder-kanban.svg', alt: 'Others' },
 ];
 
 function Header({ seccionActiva, onSelectSection }) {
@@ -37,5 +38,10 @@ function Header({ seccionActiva, onSelectSection }) {
     </>
   );
 }
+
+Header.propTypes = {
+  seccionActiva: PropTypes.number.isRequired,
+  onSelectSection: PropTypes.func.isRequired,
+};
 
 export default Header;
